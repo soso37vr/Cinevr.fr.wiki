@@ -86,7 +86,7 @@ Le projet fonctionne **entièrement côté client** (aucun backend requis).
 1. Cloner le dépôt :
 
 ```bash
-[cinevr (4).html](https://github.com/user-attachments/files/25150845/cinevr.4.html)
+https://github.com/user-attachments/files/25150845/cinevr.4.html
 
 ```
 
